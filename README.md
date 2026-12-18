@@ -10,3 +10,4 @@ This repo contains various small projects.
 **7. MATLAB Code:** MATLAB scripts written for university assignments that didn't deserve their own folder.  
 **8. Analog Conditioning Circuit:** A circuit to condition an analog audio signal from a microphone to the fed into a ADC.  
 **9. Bolt Pretension Analysis:** A Python script for ANSYS to automatically iterate through bolt pretension models and save the data as a csv, and MATLAB code to post-process the data.
+** 10. Random Scripts:** A variety of scripts.
